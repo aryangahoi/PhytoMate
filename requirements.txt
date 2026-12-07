@@ -1,0 +1,7 @@
+streamlit>=1.25.0
+tensorflow==2.18.0
+numpy
+pillow
+scikit-learn
+python-dotenv
+google-generativeai
